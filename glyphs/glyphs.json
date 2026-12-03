@@ -1,0 +1,69 @@
+{
+ "_note": "字の切り抜き。字 (char) は、本文を頁の字の並びに順に当てたもので、字の枠 (region) は自動で割り出したもの。一字ずつは確かめていないので、どの字も候補 (check: \"候補\")。region は元の頁の原寸の画素 [x, y, w, h]、iiif はその範囲の元の大きさの画像の URL、page は元の頁を見るページ",
+ "license": "CC0 1.0",
+ "books": [
+  {
+   "book": "恩命帖 (1943 年の複製)",
+   "year": "1943",
+   "source": "https://dl.ndl.go.jp/pid/1140013",
+   "holder": "国立国会図書館",
+   "count": 3,
+   "scripts": {
+    "草書": 3
+   }
+  }
+ ],
+ "glyphs": [
+  {
+   "file": "glyphs/0001.jpg",
+   "char": "戰",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/1140013",
+   "page": "https://dl.ndl.go.jp/pid/1140013/1/6",
+   "region": [
+    2653,
+    487,
+    236,
+    368
+   ],
+   "rotate": 0,
+   "order": 0,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140013/R0000006/2653,487,236,368/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0002.jpg",
+   "char": "文",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/1140013",
+   "page": "https://dl.ndl.go.jp/pid/1140013/1/6",
+   "region": [
+    1279,
+    1469,
+    202,
+    270
+   ],
+   "rotate": 0,
+   "order": 1,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140013/R0000006/1279,1469,202,270/full/0/default.jpg"
+  },
+  {
+   "file": "glyphs/0003.jpg",
+   "char": "落",
+   "check": "候補",
+   "script": "草書",
+   "book": "https://dl.ndl.go.jp/pid/1140013",
+   "page": "https://dl.ndl.go.jp/pid/1140013/1/6",
+   "region": [
+    1258,
+    1764,
+    207,
+    284
+   ],
+   "rotate": 0,
+   "order": 2,
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140013/R0000006/1258,1764,207,284/full/0/default.jpg"
+  }
+ ]
+}

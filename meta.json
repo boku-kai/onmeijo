@@ -1,0 +1,122 @@
+{
+ "id": "w082",
+ "repo": "onmeijo",
+ "repository": "https://github.com/boku-kai/onmeijo",
+ "title": "恩命帖",
+ "writer": "藤原佐理",
+ "script": "草書",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1140482",
+   "title": "複製本 (1947 年)",
+   "year": 1947,
+   "source": "https://dl.ndl.go.jp/pid/1140482",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1140482/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1140482/images/005.jpg",
+     "thumb": "ndl/1140482/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140482/R0000005",
+     "width": 3653,
+     "height": 2732,
+     "rect": [
+      438,
+      248,
+      1272,
+      2324
+     ]
+    },
+    {
+     "file": "ndl/1140482/images/006-1.jpg",
+     "thumb": "ndl/1140482/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140482/R0000006",
+     "width": 3653,
+     "height": 2732,
+     "rect": [
+      1823,
+      278,
+      1297,
+      2170
+     ]
+    },
+    {
+     "file": "ndl/1140482/images/006-2.jpg",
+     "thumb": "ndl/1140482/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140482/R0000006",
+     "width": 3653,
+     "height": 2732,
+     "rect": [
+      464,
+      278,
+      1330,
+      2297
+     ]
+    },
+    {
+     "file": "ndl/1140482/images/007-1.jpg",
+     "thumb": "ndl/1140482/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140482/R0000007",
+     "width": 3653,
+     "height": 2732,
+     "rect": [
+      1976,
+      226,
+      1114,
+      2273
+     ]
+    },
+    {
+     "file": "ndl/1140482/images/007-2.jpg",
+     "thumb": "ndl/1140482/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1140482/R0000007",
+     "width": 3653,
+     "height": 2732,
+     "rect": [
+      490,
+      241,
+      1263,
+      2305
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 3,
+  "books": [
+   {
+    "book": "恩命帖 (1943 年の複製)",
+    "year": "1943",
+    "source": "https://dl.ndl.go.jp/pid/1140013",
+    "holder": "国立国会図書館",
+    "count": 3,
+    "scripts": {
+     "草書": 3
+    }
+   }
+  ]
+ },
+ "card": {
+  "file": "card.jpg",
+  "source": "https://dl.ndl.go.jp/pid/1140013/1/6",
+  "license": "保護期間満了 (インターネット公開)",
+  "artist": "",
+  "credit": "国立国会図書館デジタルコレクション (恩命帖 (1943 年の複製))"
+ }
+}
